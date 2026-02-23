@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Marketing Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" aria-label="Loading">
+    <div class="spinner"></div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="logo" data-i18n="nav.logo">Growth Marketing</a>
+      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="desktop-menu">
+        <a href="#hero" data-i18n="nav.home">Home</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="lang-toggle" class="icon-btn" aria-label="Switch language" data-i18n="nav.lang">AR</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Switch theme" aria-live="polite">
+          <span class="theme-icon">☾</span>
+        </button>
+        <a class="btn primary" href="#contact" data-i18n="nav.cta">Start Your Project</a>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" role="navigation">
+      <a href="#hero" data-i18n="nav.home">Home</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero" data-reveal="fade-up">
+      <div class="hero-bg">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Digital Growth Partner</p>
+        <h1 data-i18n="hero.title">Grow Your Business with Professional Marketing</h1>
+        <p class="subtitle" data-i18n="hero.subtitle">We build high-impact marketing strategies that blend creativity, data, and performance to scale your revenue.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact" data-i18n="hero.primary">Get Started</a>
+          <a class="btn ghost" href="#services" data-i18n="hero.secondary">View Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat" data-reveal="fade-up">
+            <span class="stat-value">120+</span>
+            <span class="stat-label" data-i18n="hero.stat1">Campaigns Launched</span>
+          </div>
+          <div class="stat" data-reveal="fade-up">
+            <span class="stat-value">4.8★</span>
+            <span class="stat-label" data-i18n="hero.stat2">Client Satisfaction</span>
+          </div>
+          <div class="stat" data-reveal="fade-up">
+            <span class="stat-value">$12M</span>
+            <span class="stat-label" data-i18n="hero.stat3">Revenue Driven</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" data-reveal="fade-up">
+      <div class="container split">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="about.eyebrow">About Us</p>
+          <h2 data-i18n="about.title">We are the growth team behind bold brands.</h2>
+          <p class="subtitle" data-i18n="about.subtitle">From strategy to execution, we blend creative storytelling with data-driven optimization to deliver measurable results.</p>
+        </div>
+        <div class="features">
+          <article class="card" data-reveal="fade-up">
+            <div class="icon-circle">💼</div>
+            <h3 data-i18n="about.feature1.title">Professional Team</h3>
+            <p data-i18n="about.feature1.desc">Experienced strategists, designers, and media buyers aligned on growth.</p>
+          </article>
+          <article class="card" data-reveal="fade-up">
+            <div class="icon-circle">🧭</div>
+            <h3 data-i18n="about.feature2.title">Smart Marketing Strategy</h3>
+            <p data-i18n="about.feature2.desc">Full-funnel frameworks tailored to your audience and goals.</p>
+          </article>
+          <article class="card" data-reveal="fade-up">
+            <div class="icon-circle">📊</div>
+            <h3 data-i18n="about.feature3.title">Data Driven Results</h3>
+            <p data-i18n="about.feature3.desc">Continuous testing, analytics, and insights to maximize ROI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section" data-reveal="fade-up">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
+          <h2 data-i18n="services.title">Full-stack marketing to accelerate your growth.</h2>
+          <p class="subtitle" data-i18n="services.subtitle">We design, execute, and optimize multi-channel campaigns that convert.</p>
+        </div>
+        <div class="grid services-grid">
+          <article class="card service" data-reveal="fade-up">
+            <div class="icon-circle">🚀</div>
+            <h3 data-i18n="services.seo.title">SEO Optimization</h3>
+            <p data-i18n="services.seo.desc">Technical audits, on-page, and content sprints to rank and convert.</p>
+          </article>
+          <article class="card service" data-reveal="fade-up">
+            <div class="icon-circle">📱</div>
+            <h3 data-i18n="services.social.title">Social Media Marketing</h3>
+            <p data-i18n="services.social.desc">Creative storytelling with performance ad sets across social platforms.</p>
+          </article>
+          <article class="card service" data-reveal="fade-up">
+            <div class="icon-circle">✏️</div>
+            <h3 data-i18n="services.content.title">Content Marketing</h3>
+            <p data-i18n="services.content.desc">Editorial calendars, blogs, and lead magnets aligned to your funnel.</p>
+          </article>
+          <article class="card service" data-reveal="fade-up">
+            <div class="icon-circle">🎨</div>
+            <h3 data-i18n="services.branding.title">Branding</h3>
+            <p data-i18n="services.branding.desc">Brand systems that make you memorable and trusted.</p>
+          </article>
+          <article class="card service" data-reveal="fade-up">
+            <div class="icon-circle">💳</div>
+            <h3 data-i18n="services.paid.title">Paid Ads Management</h3>
+            <p data-i18n="services.paid.desc">ROI-first campaigns across Google, Meta, and programmatic.</p>
+          </article>
+          <article class="card service" data-reveal="fade-up">
+            <div class="icon-circle">📈</div>
+            <h3 data-i18n="services.analytics.title">Analytics & Reporting</h3>
+            <p data-i18n="services.analytics.desc">Dashboards, attribution, and insights to drive decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section" data-reveal="fade-up">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow" data-i18n="portfolio.eyebrow">Portfolio</p>
+          <h2 data-i18n="portfolio.title">Selected work that moved the needle.</h2>
+          <p class="subtitle" data-i18n="portfolio.subtitle">A mix of performance campaigns and brand launches.</p>
+        </div>
+        <div class="grid portfolio-grid">
+          <figure class="card project" data-reveal="fade-up">
+            <img src="https://via.placeholder.com/600x400" alt="Project Alpha" loading="lazy">
+            <figcaption>
+              <h3 data-i18n="portfolio.p1.title">Project Alpha</h3>
+              <p data-i18n="portfolio.p1.category">Ecommerce | Paid Media</p>
+            </figcaption>
+          </figure>
+          <figure class="card project" data-reveal="fade-up">
+            <img src="https://via.placeholder.com/600x400" alt="Project Beta" loading="lazy">
+            <figcaption>
+              <h3 data-i18n="portfolio.p2.title">Project Beta</h3>
+              <p data-i18n="portfolio.p2.category">B2B SaaS | Demand Gen</p>
+            </figcaption>
+          </figure>
+          <figure class="card project" data-reveal="fade-up">
+            <img src="https://via.placeholder.com/600x400" alt="Project Gamma" loading="lazy">
+            <figcaption>
+              <h3 data-i18n="portfolio.p3.title">Project Gamma</h3>
+              <p data-i18n="portfolio.p3.category">Fintech | Brand Launch</p>
+            </figcaption>
+          </figure>
+          <figure class="card project" data-reveal="fade-up">
+            <img src="https://via.placeholder.com/600x400" alt="Project Delta" loading="lazy">
+            <figcaption>
+              <h3 data-i18n="portfolio.p4.title">Project Delta</h3>
+              <p data-i18n="portfolio.p4.category">Healthcare | Content</p>
+            </figcaption>
+          </figure>
+          <figure class="card project" data-reveal="fade-up">
+            <img src="https://via.placeholder.com/600x400" alt="Project Epsilon" loading="lazy">
+            <figcaption>
+              <h3 data-i18n="portfolio.p5.title">Project Epsilon</h3>
+              <p data-i18n="portfolio.p5.category">Marketplace | SEO</p>
+            </figcaption>
+          </figure>
+          <figure class="card project" data-reveal="fade-up">
+            <img src="https://via.placeholder.com/600x400" alt="Project Zeta" loading="lazy">
+            <figcaption>
+              <h3 data-i18n="portfolio.p6.title">Project Zeta</h3>
+              <p data-i18n="portfolio.p6.category">Education | Social</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section" data-reveal="fade-up">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow" data-i18n="pricing.eyebrow">Pricing</p>
+          <h2 data-i18n="pricing.title">Choose the plan that fits your goals.</h2>
+          <p class="subtitle" data-i18n="pricing.subtitle">Transparent, scalable packages for every growth stage.</p>
+        </div>
+        <div class="grid pricing-grid">
+          <article class="card pricing-card" data-reveal="fade-up">
+            <h3 data-i18n="pricing.basic.title">Basic Plan</h3>
+            <p class="price" data-i18n="pricing.basic.price">$699/mo</p>
+            <ul>
+              <li data-i18n="pricing.basic.f1">Website audit & quick wins</li>
+              <li data-i18n="pricing.basic.f2">2 campaigns/month</li>
+              <li data-i18n="pricing.basic.f3">Monthly reporting</li>
+            </ul>
+            <a class="btn ghost" href="#contact" data-i18n="pricing.basic.cta">Start Basic</a>
+          </article>
+          <article class="card pricing-card recommended" data-reveal="fade-up">
+            <div class="badge" data-i18n="pricing.recommended">Recommended</div>
+            <h3 data-i18n="pricing.pro.title">Professional Plan</h3>
+            <p class="price" data-i18n="pricing.pro.price">$1299/mo</p>
+            <ul>
+              <li data-i18n="pricing.pro.f1">Full-funnel strategy</li>
+              <li data-i18n="pricing.pro.f2">4-6 campaigns/month</li>
+              <li data-i18n="pricing.pro.f3">Weekly optimization</li>
+              <li data-i18n="pricing.pro.f4">Advanced analytics</li>
+            </ul>
+            <a class="btn primary" href="#contact" data-i18n="pricing.pro.cta">Start Professional</a>
+          </article>
+          <article class="card pricing-card" data-reveal="fade-up">
+            <h3 data-i18n="pricing.business.title">Business Plan</h3>
+            <p class="price" data-i18n="pricing.business.price">Custom</p>
+            <ul>
+              <li data-i18n="pricing.business.f1">Dedicated growth squad</li>
+              <li data-i18n="pricing.business.f2">Multi-market expansion</li>
+              <li data-i18n="pricing.business.f3">Always-on experimentation</li>
+              <li data-i18n="pricing.business.f4">Executive reporting</li>
+            </ul>
+            <a class="btn ghost" href="#contact" data-i18n="pricing.business.cta">Talk to Us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section" data-reveal="fade-up">
+      <div class="container">
+        <div class="section-header center">
+          <p class="eyebrow" data-i18n="testimonials.eyebrow">Testimonials</p>
+          <h2 data-i18n="testimonials.title">What our clients say.</h2>
+          <p class="subtitle" data-i18n="testimonials.subtitle">Real feedback from partners we scaled with.</p>
+        </div>
+        <div class="testimonial-slider" role="region" aria-label="Testimonials" aria-roledescription="carousel">
+          <div class="slider-track" id="testimonial-track">
+            <blockquote class="slide" aria-roledescription="slide" aria-label="1 of 3">
+              <div class="stars">★★★★★</div>
+              <p data-i18n="testimonials.t1.quote">“Their team rebuilt our acquisition engine and doubled ROAS in 90 days.”</p>
+              <footer>
+                <cite data-i18n="testimonials.t1.name">Sarah Chen</cite>
+                <span data-i18n="testimonials.t1.role">CMO, SaaS Startup</span>
+              </footer>
+            </blockquote>
+            <blockquote class="slide" aria-roledescription="slide" aria-label="2 of 3">
+              <div class="stars">★★★★★</div>
+              <p data-i18n="testimonials.t2.quote">“Transparent reporting and relentless optimization. We trust them with every launch.”</p>
+              <footer>
+                <cite data-i18n="testimonials.t2.name">Omar Ali</cite>
+                <span data-i18n="testimonials.t2.role">Founder, D2C Brand</span>
+              </footer>
+            </blockquote>
+            <blockquote class="slide" aria-roledescription="slide" aria-label="3 of 3">
+              <div class="stars">★★★★☆</div>
+              <p data-i18n="testimonials.t3.quote">“The team is proactive, data-driven, and fast. Our pipeline is healthier than ever.”</p>
+              <footer>
+                <cite data-i18n="testimonials.t3.name">Lina Haddad</cite>
+                <span data-i18n="testimonials.t3.role">Head of Growth, Fintech</span>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="slider-controls">
+            <button id="prev-testimonial" aria-label="Previous testimonial">&lt;</button>
+            <div class="dots" id="testimonial-dots" role="tablist" aria-label="Testimonial navigation"></div>
+            <button id="next-testimonial" aria-label="Next testimonial">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" data-reveal="fade-up">
+      <div class="container split">
+        <div class="contact-form">
+          <div class="section-header">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+            <h2 data-i18n="contact.title">Let’s build your next growth chapter.</h2>
+            <p class="subtitle" data-i18n="contact.subtitle">Tell us about your goals and we’ll craft a plan.</p>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" data-i18n="contact.name">Name</label>
+              <input type="text" id="name" name="name" required aria-required="true">
+              <span class="error" id="error-name" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.email">Email</label>
+              <input type="email" id="email" name="email" required aria-required="true">
+              <span class="error" id="error-email" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="contact.message">Message</label>
+              <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+              <span class="error" id="error-message" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn primary" data-i18n="contact.submit">Send Message</button>
+            <p class="form-success" id="form-success" hidden data-i18n="contact.success">Thanks! We’ll get back to you shortly.</p>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="info-card card" data-reveal="fade-up">
+            <h3 data-i18n="contact.info.title">Visit Us</h3>
+            <p data-i18n="contact.info.desc">We partner with clients worldwide from our remote-first studio.</p>
+            <p><strong data-i18n="contact.info.email.label">Email:</strong> <a href="mailto:hello@growthmarketing.com">hello@growthmarketing.com</a></p>
+            <p><strong data-i18n="contact.info.phone.label">Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a></p>
+          </div>
+          <div class="map card" data-reveal="fade-up">
+            <iframe title="Map" src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-reveal="fade-up">
+    <div class="container footer-content">
+      <p data-i18n="footer.text">© 2026 Growth Marketing. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#services" data-i18n="footer.services">Services</a>
+        <a href="#portfolio" data-i18n="footer.portfolio">Portfolio</a>
+        <a href="#contact" data-i18n="footer.contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script>
+    (function() {
+      var storedTheme = localStorage.getItem('themePreference');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = storedTheme || (prefersDark ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+      var storedLang = localStorage.getItem('langPreference') || 'en';
+      document.documentElement.lang = storedLang;
+      document.documentElement.dir = storedLang === 'ar' ? 'rtl' : 'ltr';
+    })();
+  </script>
+  <script src="script.js" defer></script>
+</body>
+</html>
